@@ -1,20 +1,22 @@
 @charset "UTF-8";
 /*===================================================================
-  ALLIANCE TRAVEL — "Silk Road Heritage" design system
-  Palette : warm sand / terracotta / clay-brown / ochre-gold
+  AZ-QU TRAVEL — visual identity design system
+  Palette : warm sand + leaf-green + amber-gold + dome-teal (from the Az-Qu badge)
   Type    : Fraunces (display serif) + Manrope (body sans)
-  Signature: pointed-arch (mihrab) motif + 8-point star ornament
+  Signature: pointed-arch (mihrab) motif + 8-point star ornament + badge emblem
 ===================================================================*/
 
 :root{
 	--sand:#F3E9DC;
 	--paper:#FBF5EC;
 	--cream:#FFFDF8;
-	--clay:#B5532A;
-	--clay-deep:#8C3D1C;
-	--clay-soft:#C9673C;
-	--gold:#BE8B2C;
-	--gold-soft:#E2BD6A;
+	--clay:#4C7D24;
+	--clay-deep:#33561A;
+	--clay-soft:#6B9A33;
+	--gold:#D98A1E;
+	--gold-soft:#F1B84A;
+	--teal:#1E9AA6;
+	--teal-deep:#16707A;
 	--ink:#2E2620;
 	--ink-soft:#5C5046;
 	--muted:#8A7C6D;
@@ -31,7 +33,7 @@
 	--font-body:'Manrope', system-ui, -apple-system, sans-serif;
 	--ease:cubic-bezier(.22,.61,.36,1);
 	/* subtle 8-point star tile */
-	--star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23B5532A' stroke-width='1.1' opacity='.5'%3E%3Cpath d='M30 8l6 16 16 6-16 6-6 16-6-16-16-6 16-6z'/%3E%3Crect x='18' y='18' width='24' height='24' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E");
+	--star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%234C7D24' stroke-width='1.1' opacity='.5'%3E%3Cpath d='M30 8l6 16 16 6-16 6-6 16-6-16-16-6 16-6z'/%3E%3Crect x='18' y='18' width='24' height='24' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -93,12 +95,12 @@ button:focus{outline:none}
 }
 .at-eyebrow::before{
 	content:"";width:34px;height:2px;
-	background:linear-gradient(90deg,var(--gold),var(--clay));
+	background:linear-gradient(90deg,var(--teal),var(--clay));
 	border-radius:2px;
 }
 .at-eyebrow.is-center::after{
 	content:"";width:34px;height:2px;
-	background:linear-gradient(90deg,var(--clay),var(--gold));
+	background:linear-gradient(90deg,var(--clay),var(--teal));
 	border-radius:2px;
 }
 
@@ -128,7 +130,7 @@ button:focus{outline:none}
 .at-nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
 
 .at-logo{display:inline-flex;align-items:center;gap:12px;color:var(--cream)}
-.at-logo img{height:52px;width:52px;background:#fff;border-radius:50%;box-shadow:0 3px 12px rgba(46,38,32,.22)}
+.at-logo img{height:60px;width:auto;border-radius:8px;filter:drop-shadow(0 5px 12px rgba(20,34,14,.4))}
 .at-logo-text{display:none}
 .at-logo-text b{
 	font-family:var(--font-display);font-weight:600;font-size:1.32rem;letter-spacing:.02em;
@@ -153,7 +155,7 @@ button:focus{outline:none}
 .at-nav-links > li > a:hover::after{transform:scaleX(1)}
 .at-nav-links .at-cta{
 	background:var(--clay);color:var(--cream);padding:10px 20px;
-	box-shadow:0 12px 22px -10px rgba(140,61,28,.8);
+	box-shadow:0 12px 22px -10px rgba(51,86,26,.8);
 }
 .at-nav-links .at-cta::after{display:none}
 .at-nav-links .at-cta:hover{background:var(--clay-deep)}
@@ -165,12 +167,12 @@ button:focus{outline:none}
 	border-bottom:1px solid var(--line-soft);
 }
 .at-nav.scrolled .at-logo{color:var(--ink)}
-.at-nav.scrolled .at-logo img{box-shadow:0 2px 9px rgba(46,38,32,.16)}
-/* real circular emblem logo on a white "coin" so it reads on dark + light */
-.mu-footer-brand .at-logo img{height:70px;width:70px}
+.at-nav.scrolled .at-logo img{filter:drop-shadow(0 3px 8px rgba(20,34,14,.22))}
+/* badge emblem logo — floats on its own transparent silhouette (dark + light) */
+.mu-footer-brand .at-logo img{height:92px;width:auto}
 .at-detail-bar .wm{display:none}
-.at-detail-bar .at-logo img{background:#fff;border-radius:50%;box-shadow:0 2px 9px rgba(0,0,0,.18)}
-@media (max-width:991px){.at-logo img{height:46px;width:46px}}
+.at-detail-bar .at-logo img{filter:drop-shadow(0 2px 7px rgba(20,34,14,.22))}
+@media (max-width:991px){.at-logo img{height:52px;width:auto}}
 .at-nav.scrolled .at-nav-links > li > a{color:var(--ink-soft)}
 .at-nav.scrolled .at-nav-links > li > a:hover{color:var(--clay)}
 .at-nav.scrolled .at-nav-links .at-cta{color:var(--cream)}
@@ -224,13 +226,13 @@ button:focus{outline:none}
 	font-family:var(--font-body);font-weight:700;font-size:.98rem;letter-spacing:.01em;
 	text-transform:none;color:var(--cream);background:var(--clay);
 	padding:14px 30px;border:1px solid var(--clay);border-radius:999px;
-	box-shadow:0 18px 30px -16px rgba(140,61,28,.85);
+	box-shadow:0 18px 30px -16px rgba(51,86,26,.85);
 	transition:transform .3s var(--ease),background .3s var(--ease),box-shadow .3s var(--ease);
 }
 .mu-book-now-btn::after{content:"\f178";font-family:FontAwesome;font-size:.85em;transition:transform .3s var(--ease)}
 .mu-book-now-btn:hover,.mu-book-now-btn:focus{
 	color:var(--cream);background:var(--clay-deep);transform:translateY(-3px);
-	box-shadow:0 24px 38px -16px rgba(140,61,28,.9);
+	box-shadow:0 24px 38px -16px rgba(51,86,26,.9);
 }
 .mu-book-now-btn:hover::after{transform:translateX(4px)}
 .mu-book-now-btn.ghost{
@@ -255,14 +257,14 @@ button:focus{outline:none}
 /*-------------------------------------------------*/
 #mu-hero{
 	position:relative;width:100%;min-height:100vh;display:flex;align-items:center;
-	background:url("assets/images/at-hero.jpg") center/cover no-repeat scroll;
+	background:url("assets/images/akmalshoh-bukhara-sunset.jpg") center/cover no-repeat scroll;
 	overflow:hidden;
 }
 #mu-hero::after{
 	content:"";position:absolute;inset:0;z-index:1;
 	background:
-		radial-gradient(120% 90% at 78% 12%,rgba(190,139,44,.28),transparent 55%),
-		linear-gradient(115deg,rgba(46,30,18,.92) 0%,rgba(120,52,24,.62) 48%,rgba(46,30,18,.45) 100%);
+		radial-gradient(120% 90% at 78% 12%,rgba(217,138,30,.28),transparent 55%),
+		linear-gradient(115deg,rgba(20,34,14,.92) 0%,rgba(38,70,24,.62) 48%,rgba(20,34,14,.45) 100%);
 }
 /* decorative arch glow bottom */
 #mu-hero::before{
@@ -438,10 +440,10 @@ button:focus{outline:none}
 /*-------------------------------------------------*/
 #mu-testimonials{
 	position:relative;width:100%;
-	background:url("assets/images/at-testimonials.jpg") center/cover no-repeat scroll}
+	background:url("assets/images/akmalshoh-khiva.jpg") center/cover no-repeat scroll}
 #mu-testimonials::before{
 	content:"";position:absolute;inset:0;
-	background:linear-gradient(120deg,rgba(46,30,18,.93),rgba(120,52,24,.78))}
+	background:linear-gradient(120deg,rgba(20,34,14,.93),rgba(38,70,24,.78))}
 .mu-testimonials-area{position:relative;z-index:2;padding:120px 0 150px}
 .mu-testimonials-area h2{color:var(--cream);text-align:center;margin-bottom:8px}
 .mu-testimonials-block{max-width:840px;margin:54px auto 0}
@@ -516,7 +518,7 @@ button:focus{outline:none}
 .mu-contact-form textarea.form-control{min-height:140px;resize:vertical}
 .mu-contact-form .form-control:focus{
 	background:var(--cream);border-color:var(--clay);
-	box-shadow:0 0 0 4px rgba(181,83,42,.12);outline:none}
+	box-shadow:0 0 0 4px rgba(76,125,36,.12);outline:none}
 .mu-contact-form .form-control::placeholder{color:var(--muted)}
 .mu-send-msg-btn{
 	display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
@@ -599,7 +601,7 @@ button:focus{outline:none}
 .at-cert:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
 .at-cert-figure{
 	position:relative;padding:34px;background:
-		radial-gradient(120% 80% at 50% 0%,rgba(190,139,44,.12),transparent 60%),var(--sand);
+		radial-gradient(120% 80% at 50% 0%,rgba(217,138,30,.12),transparent 60%),var(--sand);
 	border-bottom:1px solid var(--line);text-align:center}
 .at-cert-figure::before{content:"";position:absolute;inset:0;background:var(--star);background-size:44px 44px;opacity:.06}
 .at-cert-figure img{
